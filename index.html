@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="./style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet"
+/>
+</head>
+<body>
+
+<!-- Player one name Start -->
+
+<div class="game-container" id="playerOneName">
+    <h1 class="heading">Wanna Play game?</h1>
+    <form>
+  <input
+  id="playerOneNamelnput"
+  class="game-input"
+   type="text"
+   placeholder="What is your name?(player-1)"
+   >
+    </form>
+<button id="playerOneNameBtn" class="game-btn">
+    Start Game
+</button>
+<h2 id="playerOneNameError" class="error-message" hidden>
+    Name Is Missing
+
+</h2>
+</div>
+ <!-- Player one name End -->
+
+ <!-- Player one Number Start -->
+
+   <div class="game-container" id="playerOneNumber" hidden>
+    <h1 id="playerOneNumberHeading" class="heading">
+        player-1
+        </h2>
+    <form>
+  <input
+  id="playerOneNumberlnput"
+  class="game-input"
+   type="text"
+   placeholder="Give a Number"
+   />
+    </form>
+<button id="playerOneNumberBtn" class="game-btn">
+    Let's play
+</button>
+<h2 id="playerOneNumberError" class="error-message"hidden>
+   Pleass give a Number
+
+</h2>
+</div>
+
+
+ <script src="./script.js"></script>
+</body>
+</html>
